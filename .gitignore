@@ -4,3 +4,9 @@ model.pth
 /.idea
 pok.zip
 first_first.ipynb
+/PokemonData
+model_plot.png
+/models
+/data_split
+training_curves.png
+pokemon_cnn.ipynb
